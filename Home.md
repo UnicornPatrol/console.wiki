@@ -7,4 +7,4 @@ Welcome to the console wiki!
 
 ## Meetings
 
-[[Initial thoughts, November 19, 2019|meetings_2019-11-19_firstplanning]]
+[[Initial thoughts, November 19, 2019|2019.11.19 Initial planning]]
