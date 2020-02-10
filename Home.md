@@ -5,6 +5,8 @@ Welcome to the console wiki!
 
 [[First design thoughts]]
 
+[[User Stories]]
+
 [[Authentication Scenarios]]
 
 ## Meetings
